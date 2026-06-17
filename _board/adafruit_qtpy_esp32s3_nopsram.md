@@ -13,6 +13,7 @@ bootloader_id: adafruit_qtpy_esp32s3
 downloads_display: true
 download_instructions: https://learn.adafruit.com/adafruit-qt-py-esp32-s3/circuitpython-2
 features:
+  - Bluetooth/BTLE
   - STEMMA QT/QWIIC
   - USB-C
   - Breadboard-Friendly
